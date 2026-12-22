@@ -1,0 +1,8 @@
+{
+  "name": "Pratik Katip",
+  "short_name": "PratikKatip",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#2563eb"
+}
